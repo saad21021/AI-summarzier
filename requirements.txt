@@ -1,0 +1,6 @@
+streamlit
+openai-whisper
+torch
+google-genai
+python-dotenv
+ffmpeg-python
